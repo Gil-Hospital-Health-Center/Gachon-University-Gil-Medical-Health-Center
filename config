@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://git.chatgpt-team.site/2ef03c39-143c-440c-b1e8-71cff3d358f4/appgprj_6b06786f23208191ba1c8f515a7ae8c9.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
